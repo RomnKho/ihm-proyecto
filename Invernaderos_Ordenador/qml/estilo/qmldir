@@ -1,0 +1,6 @@
+singleton Estilo 1.0 Estilo.qml
+singleton Navegacion 1.0 Navegacion.qml
+Tarjeta 1.0 Tarjeta.qml
+Fila 1.0 Fila.qml
+Boton 1.0 Boton.qml
+Ajuste 1.0 Ajuste.qml

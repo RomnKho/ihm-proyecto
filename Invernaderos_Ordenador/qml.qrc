@@ -1,0 +1,31 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/Aplicacion.qml</file>
+        <file>qml/Cabecera.qml</file>
+        <file>qml/BarraNav.qml</file>
+        <file>qml/PantallaPin.qml</file>
+        <file>qml/PantallaDatos.qml</file>
+        <file>qml/PantallaHistoricos.qml</file>
+        <file>qml/PantallaAcciones.qml</file>
+        <file>qml/PantallaConfig.qml</file>
+        <file>qml/PantallaEsquema.qml</file>
+        <file>qml/PantallaAlarmas.qml</file>
+        <file>qml/PantallaAlarmaActiva.qml</file>
+        <file>qml/PantallaConfirmar.qml</file>
+        <file>qml/VentanaSimuladorAlarmas.qml</file>
+
+        <file>qml/componentes/ControlActuador.qml</file>
+        <file>qml/componentes/GraficaCharts.qml</file>
+        <file>qml/componentes/GraficaGraphs.qml</file>
+        <file>qml/componentes/PanelConfirmar.qml</file>
+
+        <file>qml/estilo/qmldir</file>
+        <file>qml/estilo/Estilo.qml</file>
+        <file>qml/estilo/Navegacion.qml</file>
+        <file>qml/estilo/Tarjeta.qml</file>
+        <file>qml/estilo/Fila.qml</file>
+        <file>qml/estilo/Boton.qml</file>
+        <file>qml/estilo/Ajuste.qml</file>
+    </qresource>
+</RCC>
